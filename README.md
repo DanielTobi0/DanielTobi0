@@ -1,6 +1,4 @@
-Hi, I'm Daniel Tobi👋
-
-I'm an AI researcher and engineer. Right now I'm focused on **tabular foundation models**
+Hello, I'm Daniel Tobi an AI researcher and engineer. Right now I'm focused on **tabular foundation models**
 
 What I'm working on
 - Using and contributing to tabular foundation model tools
